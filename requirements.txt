@@ -1,4 +1,4 @@
-
+Python: 3.13.18
 streamlit
 pandas
 numpy
