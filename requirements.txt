@@ -1,6 +1,5 @@
-Python: 3.13.18
-streamlit
+streamlit==1.69.0
 pandas
 numpy
-scikit-learn
-joblib
+scikit-learn==1.6.1
+joblib==1.6.0
