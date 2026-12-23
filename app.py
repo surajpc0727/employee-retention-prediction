@@ -9,7 +9,7 @@ st.set_page_config(
     layout="centered"
 )
 
-model = joblib.load("best_employee_model.pkl")
+model = joblib.load("best_employee_model_compressed.pkl")
 
 st.title("Employee Retention Prediction")
 
